@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>96 Barber Bros | Prémium Borbélyszalon Budapest</title>
+    <meta name="description" content="A 96 Barber Bros egy modern férfi fodrászat és borbélyszalon Budapest szívében. Profi hajvágás, szakálligazítás és prémium szolgáltatások. Foglalj időpontot online!">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="96 Barber Bros | Prémium Borbélyszalon Budapest">
+    <meta property="og:description" content="Klasszikus és modern férfi hajvágás, szakálligazítás Budapest szívében, a Király utcában. Foglalj online!">
+    <meta property="og:image" content="assets/hero-bg.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">96 Barber Bros</a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link" data-translate="nav-about">Rólunk</a>
+                <a href="#services" class="nav-link" data-translate="nav-services">Szolgáltatások</a>
+                <a href="#barbers" class="nav-link" data-translate="nav-barbers">Borbélyok</a>
+                <a href="#contact" class="nav-link" data-translate="nav-contact">Kapcsolat</a>
+                <a href="#" class="nav-link nav-btn-secondary btn-booking-trigger" data-translate="nav-myaccount">Fiókom</a>
+                
+                <!-- Language Selector -->
+                <div class="lang-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                        <span id="currentLangLabel">HU</span>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <a href="#" class="lang-option active" data-lang="hu">HU</a>
+                        <a href="#" class="lang-option" data-lang="en">EN</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal">96 Barber Bros</h1>
+            <p class="hero-subtitle reveal" data-translate="hero-subtitle">Online időpontfoglalás</p>
+            <div class="hero-actions reveal">
+                <button class="btn btn-primary btn-booking-trigger" data-translate="hero-btn-book">Foglalás megkezdése</button>
+                <a href="#barbers" class="btn btn-outline" data-translate="hero-btn-barbers">Borbélyok</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Görgess lejjebb">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-grid">
+                <div class="about-visual reveal">
+                    <div class="about-logo-badge">96</div>
+                    <div class="about-vintage-scissors">
+                        <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <!-- Scissors SVG icon -->
+                            <circle cx="35" cy="70" r="12" />
+                            <circle cx="65" cy="70" r="12" />
+                            <line x1="39" y1="59" x2="60" y2="25" />
+                            <line x1="61" y1="59" x2="40" y2="25" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-text-content reveal">
+                    <h2 class="section-title" data-translate="about-title">A szalonról</h2>
+                    <p class="lead-text" data-translate="about-lead">“A 96 Barber Bros egy modern férfi fodrászat és borbélyszalon Budapest szívében. Profi hajvágás, szakálligazítás és igényes szolgáltatások barátságos környezetben.”</p>
+                    <p class="about-desc" data-translate="about-desc">Szolgáltatásainkat prémium kategóriás termékekkel és a legmodernebb technikákkal végezzük. A Király utcai szalonunkban nem csupán egy hajvágást kapsz, hanem egy igazi kikapcsolódást és prémium élményt.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span data-translate="about-feat-1">Könnyű online foglalás</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span data-translate="about-feat-2">7 profi borbély</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span data-translate="about-feat-3">Késő esti nyitvatartás</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" data-translate="services-title">Szolgáltatásaink</h2>
+                <p class="section-subtitle" data-translate="services-subtitle">Válassz széles körű fodrászati és borbély szolgáltatásaink közül</p>
+                
+                <!-- Category Filter -->
+                <div class="service-filters">
+                    <button class="filter-btn active" data-filter="all" data-translate="filter-all">Összes</button>
+                    <button class="filter-btn" data-filter="hair" data-translate="filter-hair">Hajvágás</button>
+                    <button class="filter-btn" data-filter="beard" data-translate="filter-beard">Szakáll</button>
+                    <button class="filter-btn" data-filter="combo" data-translate="filter-combo">Kombinált / Egyéb</button>
+                </div>
+            </div>
+
+            <div class="services-grid" id="services-grid">
+                
+                <!-- Apa-Fia hajvágás -->
+                <div class="service-card reveal" data-category="combo" data-id="1">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-1">Apa-Fia hajvágás</h3>
+                            <span class="service-badge" data-translate="filter-combo">Kombi</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-1">Közös élmény apa és fia számára. Két egymást követő prémium hajvágás.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-1">1 óra</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-1">10 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Gépi egyhossz + szakáll igazítás -->
+                <div class="service-card reveal" data-category="combo" data-id="2">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-2">Gépi egyhossz + szakáll igazítás</h3>
+                            <span class="service-badge" data-translate="filter-combo">Kombi</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-2">Gyors és precíz egyhosszú gépi hajvágás, valamint a szakáll teljes kontúrozása és igazítása.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-2">1 óra</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-2">9 500 Ft</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Gépi egyhossz hajvágás -->
+                <div class="service-card reveal" data-category="hair" data-id="3">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-3">Gépi egyhossz hajvágás</h3>
+                            <span class="service-badge" data-translate="filter-hair">Haj</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-3">Egyszerű, gyors, teljes fejen azonos hosszúságúra nyírt hajvágás géppel.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-3">30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-3">3 600 Ft</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Gyerekhajvágás -->
+                <div class="service-card reveal" data-category="hair" data-id="4">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-4">Gyerekhajvágás</h3>
+                            <span class="service-badge" data-translate="filter-hair">Haj</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-4">Hajvágás a legkisebbeknek barátságos, türelmes környezetben (12 éves korig).</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-4">30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-4">5 000 Ft</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Hajfestés -->
+                <div class="service-card reveal" data-category="combo" data-id="5">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-5">Hajfestés</h3>
+                            <span class="service-badge" data-translate="filter-combo">Egyéb</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-5">Professzionális hajfestés vagy őszhaj-fedés a természetes megjelenésért.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-5">30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-5">5 100 Ft</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Hajvágás & szakáll igazítás & festés -->
+                <div class="service-card reveal" data-category="combo" data-id="6">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-6">Hajvágás & szakáll igazítás & festés</h3>
+                            <span class="service-badge" data-translate="filter-combo">Kombi</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-6">A teljes prémium csomag: hajvágás, szakállformázás és színkorrekció.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-6">1 óra 30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-6">13 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Hajvágás (Haircut) -->
+                <div class="service-card reveal" data-category="hair" data-id="7">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-7">Hajvágás (Haircut)</h3>
+                            <span class="service-badge" data-translate="filter-hair">Haj</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-7">Klasszikus férfi hajvágás ollóval és hajvágógéppel, mosással és hajformázással.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-7">30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-7">7 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Hajvágás és szakáll igazítás (haircut&beard trim) -->
+                <div class="service-card reveal" data-category="combo" data-id="8">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-8">Hajvágás és szakáll igazítás (haircut&beard trim)</h3>
+                            <span class="service-badge" data-translate="filter-combo">Kombi</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-8">A legnépszerűbb kombinált szolgáltatásunk. Hajvágás és szakálligazítás meleg törölközős borotválással.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-8">1 óra</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-8">10 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Hosszú hajvágás (Long haircut) -->
+                <div class="service-card reveal" data-category="hair" data-id="9">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-9">Hosszú hajvágás (Long haircut)</h3>
+                            <span class="service-badge" data-translate="filter-hair">Haj</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-9">Klasszikus hosszabb férfi hajvágás ollóval és hajvágógéppel, hosszabb fazonok ápolása és vágása.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-9">1 óra</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-9">7 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+                <!-- Szakáll igazítás (Beard trim) -->
+                <div class="service-card reveal" data-category="beard" data-id="10">
+                    <div class="service-card-body">
+                        <div class="service-header-row">
+                            <h3 class="service-name" data-translate="svc-name-10">Szakáll igazítás (Beard trim)</h3>
+                            <span class="service-badge" data-translate="filter-beard">Szakáll</span>
+                        </div>
+                        <p class="service-desc" data-translate="svc-desc-10">Szakáll nyírása, formázása géppel és borotvával, kontúrvonalak kialakítása, olajos ápolás.</p>
+                        <div class="service-meta">
+                            <span class="service-duration">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                <span data-translate="svc-duration-10">30 perc</span>
+                            </span>
+                            <span class="service-price" data-translate="svc-price-10">5 000 Ft-tól</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-card-booking btn-booking-trigger" data-translate="btn-book">Időpontfoglalás</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Barbers Section -->
+    <section class="barbers" id="barbers">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title" data-translate="barbers-title">Borbélyaink</h2>
+                <p class="section-subtitle" data-translate="barbers-subtitle">Ismerd meg profi szakembereinket, akik a maximális precizitásra törekednek</p>
+            </div>
+
+            <div class="barbers-grid">
+                <!-- Mach Marci -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">MM</div>
+                    </div>
+                    <h3 class="barber-name">Mach Marci</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Mach Marci" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Szépe Áron -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">SZÁ</div>
+                    </div>
+                    <h3 class="barber-name">Szépe Áron</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Szépe Áron" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Varkoly Dániel -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">VD</div>
+                    </div>
+                    <h3 class="barber-name">Varkoly Dániel</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Varkoly Dániel" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Vágner Norbert -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">VN</div>
+                    </div>
+                    <h3 class="barber-name">Vágner Norbert</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Vágner Norbert" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Dénes Szilveszter -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">DSZ</div>
+                    </div>
+                    <h3 class="barber-name">Dénes Szilveszter</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Dénes Szilveszter" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Pup László -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">PL</div>
+                    </div>
+                    <h3 class="barber-name">Pup László</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Pup László" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+
+                <!-- Németh Attila -->
+                <div class="barber-card reveal">
+                    <div class="barber-avatar-container">
+                        <div class="barber-avatar-gradient"></div>
+                        <div class="barber-initials">NA</div>
+                    </div>
+                    <h3 class="barber-name">Németh Attila</h3>
+                    <p class="barber-role" data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                    <button class="btn btn-outline btn-sm btn-barber-select" data-barber="Németh Attila" data-translate="barber-btn">Időpont hozzá</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Hours Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <!-- Info details -->
+                <div class="contact-info reveal">
+                    <h2 class="section-title" data-translate="contact-title">Kapcsolat & Nyitvatartás</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <span class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </span>
+                            <div class="detail-text">
+                                <h3 data-translate="contact-addr-title">Címünk</h3>
+                                <p>1068 Budapest, Király utca 96.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <span class="detail-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </span>
+                            <div class="detail-text">
+                                <h3 data-translate="contact-email-title">E-mail</h3>
+                                <p><a href="mailto:96barberbros@gmail.com">96barberbros@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="opening-hours">
+                        <h3 data-translate="contact-hours-title">Nyitvatartási idő</h3>
+                        <ul class="hours-list">
+                            <li><span class="day" data-translate="day-monday">Hétfő</span><span class="time">08:00 – 23:30</span></li>
+                            <li><span class="day" data-translate="day-tuesday">Kedd</span><span class="time">08:00 – 23:30</span></li>
+                            <li><span class="day" data-translate="day-wednesday">Szerda</span><span class="time">08:00 – 23:30</span></li>
+                            <li><span class="day" data-translate="day-thursday">Csütörtök</span><span class="time">08:00 – 23:30</span></li>
+                            <li><span class="day" data-translate="day-friday">Péntek</span><span class="time">08:00 – 23:30</span></li>
+                            <li><span class="day" data-translate="day-saturday">Szombat</span><span class="time">10:00 – 22:00</span></li>
+                            <li><span class="day" data-translate="day-sunday">Vasárnap</span><span class="time">10:00 – 21:00</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="contact-map reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2695.4878239023455!2d19.063464576856715!3d47.50284687118182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741dc680327f311%3A0xe9f79fb65287e025!2sBudapest%2C%20Kir%C3%A1ly%20u.%2096%2C%201068!5e0!3m2!1shu!2shu!4v1719570000000!5m2!1shu!2shu" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>96 Barber Bros</h2>
+                    <p data-translate="footer-desc">Prémium férfi fodrászat és borbélyszalon Budapest belvárosában. Minőségi kiszolgálás, precíz hajvágások és szakálligazítások.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3 data-translate="footer-links-title">Fontos linkek</h3>
+                    <ul>
+                        <li><a href="#" onclick="alert('Foglalási szabályzat hamarosan!')" data-translate="footer-policy">Foglalási szabályzat</a></li>
+                        <li><a href="#" onclick="alert('Adatvédelmi tájékoztató hamarosan!')" data-translate="footer-privacy">Adatvédelmi tájékoztató</a></li>
+                        <li><a href="#about" data-translate="footer-about">Rólunk</a></li>
+                        <li><a href="#services" data-translate="footer-services">Szolgáltatások</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-socials">
+                    <h3 data-translate="footer-socials-title">Kövess minket</h3>
+                    <div class="social-icons">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="https://messenger.com" target="_blank" aria-label="Messenger">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" aria-label="Website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 96 Barber Bros. <span data-translate="footer-copyright">Minden jog fenntartva.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Step-by-Step Booking Modal -->
+    <div class="modal-backdrop" id="bookingModal">
+        <div class="booking-modal">
+            
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <div class="modal-title-area">
+                    <span class="modal-badge" data-translate="nav-myaccount">FOGLALÁS</span>
+                    <h2 class="modal-title" data-translate="modal-title">Időpont foglalása</h2>
+                </div>
+                <button class="modal-close" id="modalClose" aria-label="Bezárás">&times;</button>
+            </div>
+
+            <!-- Steps Progress Bar -->
+            <div class="steps-progress">
+                <div class="progress-bar-fill" id="progressFill" style="width: 20%;"></div>
+                <div class="step-nodes">
+                    <div class="step-node active" data-step="1">1</div>
+                    <div class="step-node" data-step="2">2</div>
+                    <div class="step-node" data-step="3">3</div>
+                    <div class="step-node" data-step="4">4</div>
+                    <div class="step-node" data-step="5">5</div>
+                </div>
+            </div>
+
+            <!-- Modal Content - Scrollable area -->
+            <div class="modal-body">
+                
+                <!-- Step 1: Select Service -->
+                <div class="booking-step active" data-step="1">
+                    <h3 class="step-heading" data-translate="step1-title">Válassz szolgáltatást</h3>
+                    <div class="modal-services-list" id="modalServicesList">
+                        <!-- Filled dynamically by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Step 2: Select Barber -->
+                <div class="booking-step" data-step="2">
+                    <div class="step-header-with-back">
+                        <button class="btn-step-back" data-translate="btn-back">← Vissza</button>
+                        <h3 class="step-heading" data-translate="step2-title">Válassz borbélyt</h3>
+                    </div>
+                    <div class="modal-barbers-list">
+                        <!-- Anyone option -->
+                        <div class="barber-select-card active" data-barber="Bárki">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">★</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4 data-translate="anyone-title">Bárki (Legkorábbi időpont)</h4>
+                                <p data-translate="anyone-subtitle">A legkorábban szabad borbélyhoz rendelünk</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Real Barbers -->
+                        <div class="barber-select-card" data-barber="Mach Marci">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">MM</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Mach Marci</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Szépe Áron">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">SZÁ</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Szépe Áron</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Varkoly Dániel">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">VD</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Varkoly Dániel</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Vágner Norbert">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">VN</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Vágner Norbert</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Dénes Szilveszter">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">DSZ</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Dénes Szilveszter</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Pup László">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">PL</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Pup László</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+
+                        <div class="barber-select-card" data-barber="Németh Attila">
+                            <div class="barber-select-avatar-container">
+                                <div class="barber-avatar-initials">NA</div>
+                            </div>
+                            <div class="barber-select-info">
+                                <h4>Németh Attila</h4>
+                                <p data-translate="barber-role">Férfi Fodrászat / Borbély</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-footer">
+                        <button class="btn btn-primary" id="btnStep2Next" data-translate="btn-next">Tovább</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Date & Time -->
+                <div class="booking-step" data-step="3">
+                    <div class="step-header-with-back">
+                        <button class="btn-step-back" data-translate="btn-back">← Vissza</button>
+                        <h3 class="step-heading" data-translate="step3-title">Válassz dátumot és időpontot</h3>
+                    </div>
+                    
+                    <div class="datetime-container">
+                        <!-- Dates strip -->
+                        <div class="dates-strip" id="datesStrip">
+                            <!-- Filled dynamically by JavaScript -->
+                        </div>
+
+                        <h4 class="time-slots-title" id="selectedDateTitle">Szabad időpontok</h4>
+                        <!-- Time slots grid -->
+                        <div class="time-slots-grid" id="timeSlotsGrid">
+                            <!-- Filled dynamically by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="step-footer">
+                        <button class="btn btn-primary" id="btnStep3Next" disabled data-translate="btn-select-time">Válassz időpontot</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Contact Form -->
+                <div class="booking-step" data-step="4">
+                    <div class="step-header-with-back">
+                        <button class="btn-step-back" data-translate="btn-back">← Vissza</button>
+                        <h3 class="step-heading" data-translate="step4-title">Adatok megadása</h3>
+                    </div>
+
+                    <form class="contact-form" id="bookingForm" novalidate>
+                        <div class="form-group">
+                            <label for="clientName" data-translate="form-label-name">Teljes név *</label>
+                            <input type="text" id="clientName" required placeholder="pl. Kovács János" data-translate="placeholder-name">
+                            <span class="error-msg" id="nameError" data-translate="err-name">Név megadása kötelező</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientPhone" data-translate="form-label-phone">Telefonszám *</label>
+                            <input type="tel" id="clientPhone" required placeholder="pl. +36 30 123 4567" data-translate="placeholder-phone">
+                            <span class="error-msg" id="phoneError" data-translate="err-phone">Érvényes telefonszám szükséges</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientEmail" data-translate="form-label-email">E-mail cím *</label>
+                            <input type="email" id="clientEmail" required placeholder="pl. janos@example.hu" data-translate="placeholder-email">
+                            <span class="error-msg" id="emailError" data-translate="err-email">Érvényes e-mail cím szükséges</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientNotes" data-translate="form-label-notes">Megjegyzés (opcionális)</label>
+                            <textarea id="clientNotes" placeholder="Megjegyzés a borbélynak..." data-translate="placeholder-notes"></textarea>
+                        </div>
+                        
+                        <div class="booking-terms-alert" data-translate="booking-terms">
+                            A foglalás gombra kattintva elfogadod a foglalási szabályzatunkat és adatvédelmi irányelveinket.
+                        </div>
+
+                        <div class="step-footer">
+                            <button type="submit" class="btn btn-primary" id="btnSubmitBooking" data-translate="btn-confirm">Foglalás megerősítése</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Step 5: Success Receipt -->
+                <div class="booking-step" data-step="5">
+                    <div class="success-screen">
+                        <div class="success-checkmark">
+                            <div class="checkmark-circle">
+                                <svg viewBox="0 0 52 52">
+                                    <circle class="checkmark-circle-svg" cx="26" cy="26" r="25" fill="none"/>
+                                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                </svg>
+                            </div>
+                        </div>
+                        
+                        <h3 class="success-title" data-translate="success-title">Sikeres foglalás!</h3>
+                        <p class="success-subtitle" data-translate="success-subtitle">Várunk szeretettel a szalonunkban!</p>
+                        
+                        <!-- Virtual Receipt -->
+                        <div class="virtual-receipt">
+                            <div class="receipt-header">
+                                <h4>96 Barber Bros</h4>
+                                <p>Király u. 96, Budapest</p>
+                            </div>
+                            
+                            <div class="receipt-divider"></div>
+                            
+                            <div class="receipt-row">
+                                <span class="receipt-label" data-translate="receipt-label-service">Szolgáltatás:</span>
+                                <span class="receipt-val" id="receiptService">-</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span class="receipt-label" data-translate="receipt-label-barber">Borbély:</span>
+                                <span class="receipt-val" id="receiptBarber">-</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span class="receipt-label" data-translate="receipt-label-datetime">Dátum & Idő:</span>
+                                <span class="receipt-val" id="receiptDateTime">-</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span class="receipt-label" data-translate="receipt-label-duration">Hossz:</span>
+                                <span class="receipt-val" id="receiptDuration">-</span>
+                            </div>
+                            
+                            <div class="receipt-divider"></div>
+                            
+                            <div class="receipt-row receipt-total">
+                                <span class="receipt-label" data-translate="receipt-label-price">Összeg:</span>
+                                <span class="receipt-val" id="receiptPrice">-</span>
+                            </div>
+                        </div>
+                        
+                        <div class="step-footer">
+                            <button class="btn btn-primary" id="btnSuccessClose" data-translate="btn-success-close">Kész</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
